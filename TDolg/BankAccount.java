@@ -1,4 +1,4 @@
-package TDolg;
+package tDolg;
 public class BankAccount {
     private final String accountNumber;
     public BankAccount(String accountNumber){

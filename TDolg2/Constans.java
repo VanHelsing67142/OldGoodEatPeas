@@ -1,13 +1,10 @@
-package TDolg2;
+package tDolg2;
 
 public class Constans {
 
     static final double PI = 3.14159;
-
-    public static void main(String[] args) {
-        double radius = 5;
+    public static void plosh(double radius) {
         double area = PI * radius * radius;
-
-        IO.println("Площадь круга = " + area);
+        IO.println(area);
     }
 }

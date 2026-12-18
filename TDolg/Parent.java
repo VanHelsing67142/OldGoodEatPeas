@@ -1,4 +1,4 @@
-package TDolg;
+package tDolg;
 
 public class Parent {
     public final void displayMessage() {
